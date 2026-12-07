@@ -1,0 +1,8 @@
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+pytest>=8.0
+polars>=1.30
+plotly>=6.1
+kaleido>=1.0
+jupyter>=1.1
